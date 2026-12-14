@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-float: float 10s ease-in-out infinite;
+  --animate-float-slow: float-slow 15s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-20px) scale(1.05); }
+  }
+  @keyframes float-slow {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(30px) scale(0.95); }
+  }
+}
+
+body {
+  background-color: #09090b;
+  color: #f4f4f5;
+}
