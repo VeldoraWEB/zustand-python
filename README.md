@@ -4,6 +4,8 @@
 # Backend
 ### Python 3 + FastAPI + Pydantic + Uvicorn + PyJWT
 
+### etc FSD
+
 # Запуск
 
 ### 1. Бэкенд
